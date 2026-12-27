@@ -86,7 +86,7 @@ export default function App() {
         </a>{" "}
         and{" "}
         <a
-          href="https://fascinating-llama-043d92.netlify.app/"
+          href="https://willowy-croquembouche-fa43b0.netlify.app/"
           target="_blank"
           rel="noopener noreferrer"
         >
