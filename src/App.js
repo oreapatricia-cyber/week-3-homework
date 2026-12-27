@@ -35,7 +35,7 @@ export default function App() {
     const apiKey = "94bo483a37241b0t66efb57f3864046e";
 
     const apiUrl = `https://api.shecodes.io/weather/v1/forecast?query=${encodeURIComponent(
-      city.trim()
+      city.trim(),
     )}&key=${apiKey}`;
 
     setError("");
@@ -75,6 +75,28 @@ export default function App() {
           {wind !== null && <p>💨 Wind: {wind} km/h</p>}
         </div>
       )}
+      <footer>
+        This project was coded by Patricia J. Orea
+        <a
+          href="https://www.shecodes.io/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          SheCodes
+        </a>{" "}
+        and is{" "}
+        <a
+          href="https://github.com/oreapatricia-cyber/week-3-homework"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          open-sourced on GitHub
+        </a>{" "}
+        and{" "}
+        <a href="#" onClick={(event) => event.preventDefault()}>
+          hosted on Netlify
+        </a>
+      </footer>
     </div>
   );
 }
