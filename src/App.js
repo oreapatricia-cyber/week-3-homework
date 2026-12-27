@@ -76,24 +76,20 @@ export default function App() {
         </div>
       )}
       <footer>
-        This project was coded by Patricia J. Orea
+        This project was coded byPatricia J. Orea and is{" "}
         <a
-          href="https://www.shecodes.io/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          SheCodes
-        </a>{" "}
-        and is{" "}
-        <a
-          href="https://github.com/oreapatricia-cyber/week-3-homework"
+          href="https://github.com/oreapatricia-cyber/week-3-homework/tree/main"
           target="_blank"
           rel="noopener noreferrer"
         >
           open-sourced on GitHub
         </a>{" "}
         and{" "}
-        <a href="#" onClick={(event) => event.preventDefault()}>
+        <a
+          href="https://fascinating-llama-043d92.netlify.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           hosted on Netlify
         </a>
       </footer>
