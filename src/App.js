@@ -76,9 +76,9 @@ export default function App() {
         </div>
       )}
       <footer>
-        This project was coded byPatricia J. Orea and is{" "}
+        This project was coded by <strong>Patricia J. Orea</strong> and is{" "}
         <a
-          href="https://github.com/oreapatricia-cyber/week-3-homework/tree/main"
+          href="https://github.com/oreapatricia-cyber/week-3-homework"
           target="_blank"
           rel="noopener noreferrer"
         >
